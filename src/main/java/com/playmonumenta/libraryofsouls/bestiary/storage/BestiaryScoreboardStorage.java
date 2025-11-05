@@ -95,6 +95,11 @@ public class BestiaryScoreboardStorage implements BestiaryStorage {
 		return map;
 	}
 
+	@Override
+	public boolean canGetPlayerData(Player player) {
+		return true; // scoreboard storage doesn't need loading
+	}
+
 	private static String nameToHex(String name) {
 		return Integer.toHexString(name.hashCode());
 	}

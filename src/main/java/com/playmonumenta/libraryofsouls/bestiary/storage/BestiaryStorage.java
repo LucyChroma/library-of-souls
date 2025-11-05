@@ -20,4 +20,7 @@ public interface BestiaryStorage {
 
 	/** Given a set of Souls, get a map of how many of each have been killed by the player */
 	Map<SoulEntry, Integer> getAllKilledMobs(Player player, Collection<SoulEntry> searchSouls);
+
+	/** Check whether it is possible to get the data for a player */
+	boolean canGetPlayerData(Player player);
 }

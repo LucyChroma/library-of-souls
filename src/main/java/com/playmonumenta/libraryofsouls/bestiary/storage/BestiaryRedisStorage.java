@@ -239,6 +239,11 @@ public class BestiaryRedisStorage implements BestiaryStorage, Listener {
 		return map;
 	}
 
+	@Override
+	public boolean canGetPlayerData(Player player) {
+		return mPlayerKills.containsKey(player.getUniqueId());
+	}
+
 	private static String nameToHex(final String name) {
 		return Integer.toHexString(name.hashCode());
 	}
